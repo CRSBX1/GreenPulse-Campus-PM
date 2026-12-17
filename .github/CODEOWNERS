@@ -1,0 +1,40 @@
+# Who reviews what. When a pull request changes these files, GitHub asks
+# the owner to review it. The last matching rule wins.
+# Ivan = ivanho-05, Antoni = CRSBX1
+
+# Everything else is shared: both are asked
+*                               @ivanho-05 @CRSBX1
+
+# Ivan
+/app/guide/                     @ivanho-05
+/app/dropoff/                   @ivanho-05
+/app/kiosk/                     @ivanho-05
+/components/guide/              @ivanho-05
+/components/dropoff/            @ivanho-05
+/components/kiosk/              @ivanho-05
+/data/guide.yaml                @ivanho-05
+/data/dropoff.yaml              @ivanho-05
+/data/kiosk.yaml                @ivanho-05
+/lib/yaml.ts                    @ivanho-05
+/docs/overview.md               @ivanho-05
+/docs/design-rationale.md       @ivanho-05
+/docs/impact-reflection.md      @ivanho-05
+
+# Antoni
+/app/quiz/                      @CRSBX1
+/app/rewards/                   @CRSBX1
+/app/stats/                     @CRSBX1
+/app/feedback/                  @CRSBX1
+/components/quiz/               @CRSBX1
+/components/rewards/            @CRSBX1
+/components/stats/              @CRSBX1
+/components/feedback/           @CRSBX1
+/data/quiz.yaml                 @CRSBX1
+/data/rewards.yaml              @CRSBX1
+/data/stats.yaml                @CRSBX1
+/lib/points.ts                  @CRSBX1
+/mobile/                        @CRSBX1
+/public/manifest.webmanifest    @CRSBX1
+/public/icons/                  @CRSBX1
+/docs/evidence.md               @CRSBX1
+/docs/campaign-integration.md   @CRSBX1
