@@ -23,7 +23,6 @@ The ownership tables in [README.md](README.md#who-owns-what) are the source of t
 ## 3. Contracts between the two halves
 
 - **QR receipt**: the format is `GP|<device>|<points>|<code>`, defined in `lib/qr-receipt.ts`. Never change it unless both owners have agreed.
-- **Feedback form**: it sends to the URL in `NEXT_PUBLIC_FEEDBACK_URL`. Never hard-code that URL.
 - **Browser storage**: keys start with `gp.<feature>.`. Only read or write keys that belong to the current owner's features.
 
 ## 4. Git

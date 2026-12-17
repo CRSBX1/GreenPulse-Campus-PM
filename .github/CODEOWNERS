@@ -16,19 +16,14 @@
 /data/dropoff.yaml              @ivanho-05
 /data/kiosk.yaml                @ivanho-05
 /lib/yaml.ts                    @ivanho-05
-/docs/overview.md               @ivanho-05
-/docs/design-rationale.md       @ivanho-05
-/docs/impact-reflection.md      @ivanho-05
 
 # Antoni
 /app/quiz/                      @CRSBX1
 /app/rewards/                   @CRSBX1
 /app/stats/                     @CRSBX1
-/app/feedback/                  @CRSBX1
 /components/quiz/               @CRSBX1
 /components/rewards/            @CRSBX1
 /components/stats/              @CRSBX1
-/components/feedback/           @CRSBX1
 /data/quiz.yaml                 @CRSBX1
 /data/rewards.yaml              @CRSBX1
 /data/stats.yaml                @CRSBX1
@@ -36,5 +31,3 @@
 /mobile/                        @CRSBX1
 /public/manifest.webmanifest    @CRSBX1
 /public/icons/                  @CRSBX1
-/docs/evidence.md               @CRSBX1
-/docs/campaign-integration.md   @CRSBX1

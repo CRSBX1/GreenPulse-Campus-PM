@@ -24,26 +24,16 @@ Ivan's setup must be merged before page work starts.
 - [ ] **Antoni**: Stats Dashboard (`/stats`): global and Malaysian e-waste statistics
 - [ ] **Antoni**: Mobile app: installable PWA and app wrapper
 
-## Phase 3: Expert feedback and documentation (Weeks 7–8)
+## Phase 3: Expert feedback (Weeks 7–8)
 
-Submission of the tech solution and its documentation is in **Week 8**.
+The website must be finished for the **Week 8** submission.
 
-- [ ] **Both**: Apply expert interview feedback to own pages, and log each change in `docs/expert-changes.md`
-- [ ] **Ivan**: Docs: solution overview, design rationale, impact and reflection
-- [ ] **Antoni**: Docs: solution evidence (screenshots, recordings, live URL), campaign integration
+- [ ] **Both**: Apply expert interview feedback to own pages
 
-## Phase 4: Campaign launch (Week 9)
+## Phase 4: Launch (Week 9)
 
-- [ ] **Ivan**: Google Sheet for user feedback; give Antoni the address
-- [ ] **Antoni**: Feedback form (`/feedback`) connected to the Google Sheet
-- [ ] **Ivan**: Instagram Linktree and QR codes for posts
 - [ ] **Antoni**: Release the mobile app
 
-## Phase 5: User feedback and improvements (Weeks 10–12)
+## Phase 5: Improvements from user feedback (Weeks 10–12)
 
-- [ ] **Both**: Review user feedback and list enhancements in `docs/feedback-review.md`
-- [ ] **Both**: Apply enhancements to own pages (by Week 12)
-
-## Phase 6: Wrap-up (Week 13)
-
-- [ ] **Both**: Update own doc sections for the final report
+- [ ] **Both**: Apply user feedback enhancements to own pages (by Week 12)

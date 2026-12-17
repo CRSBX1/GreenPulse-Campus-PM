@@ -25,7 +25,6 @@ Conceptual prototype for **GreenPulse Campus**, our APU Project Management (PRMG
 | E-Waste Check (quiz) | `/quiz` | Antoni |
 | GreenPoints Rewards | `/rewards` | Antoni |
 | Stats Dashboard | `/stats` | Antoni |
-| Feedback form | `/feedback` | Antoni |
 
 ## Who owns what
 
@@ -33,12 +32,11 @@ Conceptual prototype for **GreenPulse Campus**, our APU Project Management (PRMG
 
 | Area | Ivan | Antoni |
 |---|---|---|
-| Pages (`app/`) | `guide/` `dropoff/` `kiosk/` | `quiz/` `rewards/` `stats/` `feedback/` |
-| Components (`components/`) | `guide/` `dropoff/` `kiosk/` | `quiz/` `rewards/` `stats/` `feedback/` |
+| Pages (`app/`) | `guide/` `dropoff/` `kiosk/` | `quiz/` `rewards/` `stats/` |
+| Components (`components/`) | `guide/` `dropoff/` `kiosk/` | `quiz/` `rewards/` `stats/` |
 | Content (`data/`) | `guide.yaml` `dropoff.yaml` `kiosk.yaml` | `quiz.yaml` `rewards.yaml` `stats.yaml` |
 | Logic (`lib/`) | `yaml.ts` | `points.ts` |
 | Mobile app & PWA | | `mobile/` `public/manifest.webmanifest` `public/icons/` |
-| Docs (`docs/`) | `overview.md` `design-rationale.md` `impact-reflection.md` | `evidence.md` `campaign-integration.md` |
 | Deployment | Vercel project and settings | |
 
 ### Shared files
@@ -48,7 +46,6 @@ Both of us must agree before any of these change:
 - `app/layout.tsx`, `app/page.tsx`, `app/globals.css`, `components/shared/`
 - `lib/qr-receipt.ts`
 - `package.json`, `package-lock.json`, `next.config.*`, `tsconfig.json`
-- `docs/expert-changes.md`, `docs/feedback-review.md` (both add entries, nobody rewrites the other's)
 - `README.md`, `ROADMAP.md`, `AGENTS.md`, `CLAUDE.md`, `.github/`
 
 Ivan creates the shared files during setup, **including a placeholder page and a nav link for every route**, so neither of us needs to touch them while building pages.
@@ -62,8 +59,6 @@ GP|<device>|<points>|<code>        e.g.  GP|powerbank|30|a8f3k2
 ```
 
 Don't change the format unless both agree.
-
-**Feedback form → Google Sheet.** Ivan sets up the Google Sheet, and Antoni's form sends answers to it. The address goes in the `NEXT_PUBLIC_FEEDBACK_URL` environment variable (in `.env.local` and on Vercel), never in the code.
 
 **Browser storage.** Keys start with `gp.<feature>.` (e.g. `gp.rewards.points`), so pages never overwrite each other's data.
 
@@ -90,10 +85,6 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-For the feedback form, create `.env.local` with `NEXT_PUBLIC_FEEDBACK_URL=...` (ask Ivan for the value).
-
 ## Using AI tools
 
 Claude Code, opencode and similar tools read [AGENTS.md](AGENTS.md) (Claude Code through [CLAUDE.md](CLAUDE.md)), which tells them to stay inside your area.
-
-This module is AI **Amber**: record every AI session in the group's AI Declaration & Usage Log.
